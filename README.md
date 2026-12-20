@@ -1,48 +1,52 @@
-# apprendre-python-
-mon premier programme en Python pour apprendre et comprendre comment cela marche 
+# Calculatrice Python
 
-def addition (x,y):
-    z=x+y
-    print("ton resultat est", z )
+Bonjour ! 👋
 
-def soustraction (x,y):
-    z=x-y
-    print("ton resultat est", z )
+Voici mon tout premier projet publié sur GitHub : une calculatrice en Python qui fonctionne dans le terminal.
 
-def multiplication (x,y):
-    z=x*y
-    print("ton resultat est", z )   
+## Ce que fait mon programme
 
-def division (x,y):
-    if y == 0:
-        print("impossible")
-        return
-    z=x/y
-    print("ton resultat est", z )
+1. Il demande un premier nombre (`x`).
+2. Il demande un deuxième nombre (`y`).
+3. Il demande quelle opération faire : addition, soustraction, division ou multiplication.
+4. Il affiche le résultat.
 
+## Comment il est fait
 
-print("donne un nombre")
-x = int(input("x = "))
-print("Vous avez saisi :", x)
+J'ai écrit une fonction par opération :
 
-print("donne un autre nombre")
-y = int(input("y ="))
-print("le nombre est " , y)
+- `addition(x, y)`
+- `soustraction(x, y)`
+- `multiplication(x, y)`
+- `division(x, y)`
 
-print("choisi ton operation , addition , soustraction , division , multiplication?")
-z=input("z=")
+Pour la division, j'ai ajouté une vérification : si `y` vaut 0, le programme affiche « impossible » au lieu de planter.
 
-if z == "addition":
-    addition(x,y)
+Le programme utilise :
 
-elif z =="soustraction":
-        soustraction(x,y)  
+- `input()` et `int()` pour lire les nombres tapés au clavier ;
+- `if` / `elif` pour appeler la bonne fonction selon l'opération choisie ;
+- `print()` pour afficher le résultat.
 
-elif z =="division":
-     division(x,y)
+Entrer deux nombres entiers, puis écrire le nom de l'opération en minuscules (par exemple `addition`).
 
-elif z =="multiplication":
-     multiplication(x,y)
+## Exemple
+
+```
+donne un nombre
+x = 8
+Vous avez saisi : 8
+donne un autre nombre
+y = 2
+le nombre est 2
+choisi ton operation , addition , soustraction , division , multiplication?
+z = division
+ton resultat est 4.0
+```
+
+## À propos
+
+Je débute en Python, tous les conseils sont les bienvenus ! 🙂
         
      
           
