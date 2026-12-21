@@ -44,12 +44,7 @@ z = division
 ton resultat est 4.0
 ```
 
-## À propos
-
-Je débute en Python, tous les conseils sont les bienvenus ! 🙂
-
-Jeu du nombre mystère – Python
-Description
+# Jeu du nombre mystère – Python
 
 Pour apprendre les bases de Python, j'ai créé un petit jeu du nombre mystère.
 
