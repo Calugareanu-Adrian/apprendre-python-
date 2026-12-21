@@ -47,16 +47,41 @@ ton resultat est 4.0
 ## À propos
 
 Je débute en Python, tous les conseils sont les bienvenus ! 🙂
+
+Jeu du nombre mystère – Python
+Description
+
+Pour apprendre les bases de Python, j'ai créé un petit jeu du nombre mystère.
+
+Le principe est simple : l'ordinateur génère un nombre aléatoire entre 1 et 100, et le joueur doit essayer de le deviner.
+Fonctionnalités
+
+    Génération d'un nombre aléatoire avec random.randint().
+    Saisie d'un nombre avec input().
+    Indications pour savoir si le nombre recherché est plus grand ou plus petit.
+    Maximum de 10 tentatives.
+    Compteur de tentatives.
+    Message de victoire ou de défaite.
+
+Ce que j'ai appris
+
+Avec ce projet, j'ai découvert et pratiqué :
+
+    Les variables.
+    Les conditions (if, elif, else).
+    Les boucles (while).
+    L'instruction break.
+    Les conversions avec int().
+    Le module random.
+    L'affichage avec print().
+
+Objectif
+
+Ce projet est une première étape dans mon apprentissage de Python. Mon objectif est de progresser en programmation en créant des petits projets de plus en plus complexes.
+
+Projet réalisé dans le cadre de mon apprentissage personnel de Python.
         
      
           
 
 
-
-
-
-
-#soustraction(x,y)    
-#addition(x,y)
-#division(x,y)
-#multiplication(x,y)
